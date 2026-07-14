@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Convex generated + local deployment state
+convex/_generated/
+
+# Environment & secrets (Constitution IV — never commit)
+.env
+.env.*
+!.env.local.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Test coverage
+coverage/
